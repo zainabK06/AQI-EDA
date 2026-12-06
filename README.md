@@ -149,8 +149,6 @@ python -m streamlit run dashboard/app.py
 
 ## Future Improvements
 
-- Deploy the dashboard using Streamlit Community Cloud.
-- Add dashboard screenshots to this README.
 - Add more cities when reliable AQI coverage is available.
 - Include weather data to explore possible relationships with AQI patterns.
 - Add more interactive comparison options and time-based filters.
